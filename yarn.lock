@@ -3593,10 +3593,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"attr-accept@npm:^4.0.0":
-  version: 4.0.0
-  resolution: "attr-accept@npm:4.0.0"
-  checksum: 10/6604780ad997ed4d20e7a8ea46fc8ba4d2fff28006d003af94018bf9293645e6ed04307dc5dd099bc7a1345ca40fb41e7a3978e35fc23c4c10cd834199346998
+"attr-accept@npm:^4.0.1":
+  version: 4.0.1
+  resolution: "attr-accept@npm:4.0.1"
+  checksum: 10/7224dcbd49df255511aa09897d5bcd49ac667887cf67beef5a392f9fd5117fb299ed7211780b14ed9a1d4063423945c075a2670692cdea1dfbebdd41b2dcefd0
   languageName: node
   linkType: hard
 
@@ -5108,10 +5108,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"file-selector@npm:^5.0.1":
-  version: 5.0.1
-  resolution: "file-selector@npm:5.0.1"
-  checksum: 10/536a4d414d3b163915de9bbee342aebac00483bd15e1b973694074012cd18281b6f6092e01e4458c3b79af8e1dfff5db9b2636f7c3366b80ed2827202f7f4e6c
+"file-selector@npm:^5.0.2":
+  version: 5.0.3
+  resolution: "file-selector@npm:5.0.3"
+  checksum: 10/7eea847da7d630b8326328545bc4ce02dc85dc7c12915253d7b49c6d83885f9bff7e6ed4b479cc3b054030ae871eb988550a52ef772aeefb71325090e97ceaa3
   languageName: node
   linkType: hard
 
@@ -7065,19 +7065,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-dropzone@npm:^20.1.4":
-  version: 20.1.4
-  resolution: "react-dropzone@npm:20.1.4"
+"react-dropzone@npm:^20.2.1":
+  version: 20.2.1
+  resolution: "react-dropzone@npm:20.2.1"
   dependencies:
-    attr-accept: "npm:^4.0.0"
-    file-selector: "npm:^5.0.1"
+    attr-accept: "npm:^4.0.1"
+    file-selector: "npm:^5.0.2"
   peerDependencies:
     "@types/react": "*"
     react: ">= 18"
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10/6d81b46be854e3ca6c7fb051b570077177c4379c20fcd8173de5d033f243508c5b7609f4a8e148b047e99efa89417c79e5c2874863e53e4660fef317c92fdf09
+  checksum: 10/5b0c993220c89139bef1c4cf9ed1ec338081c26512f7617ab7a38155dc7ae79ceb5d328da15bce5547818368a59dab8bfd1b2758ddf1faec0083e5792d1290f6
   languageName: node
   linkType: hard
 
@@ -7652,7 +7652,7 @@ __metadata:
     ramda: "npm:^0.32.0"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
-    react-dropzone: "npm:^20.1.4"
+    react-dropzone: "npm:^20.2.1"
     react-error-boundary: "npm:^6.1.6"
     react-ga4: "npm:^3.0.1"
     react-icons: "npm:^5.7.0"
