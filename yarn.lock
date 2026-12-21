@@ -2416,10 +2416,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rolldown/plugin-babel@npm:^0.2.4":
-  version: 0.2.4
-  resolution: "@rolldown/plugin-babel@npm:0.2.4"
+"@rolldown/plugin-babel@npm:^0.3.2":
+  version: 0.3.2
+  resolution: "@rolldown/plugin-babel@npm:0.3.2"
   dependencies:
+    artichokie: "npm:^0.4.5"
     picomatch: "npm:^4.0.7"
   peerDependencies:
     "@babel/core": ^7.29.0 || ^8.0.0-rc.1
@@ -2434,7 +2435,7 @@ __metadata:
       optional: true
     vite:
       optional: true
-  checksum: 10/9178a6ecbe9dd77e9f2c2704472597aa8d04e9466c3f678121ce0dd783a75eb57c150a58fb22a2910bdd838b6edc72b06a9e23e65471ce49c4d61737d9392e61
+  checksum: 10/df0c7a7d91d71d58f2be0944554be9e78c4f431599656784d2ec301999e76a9643378e535740ba60231b83d29068b7cac3a452aa57e860518d6c55bfcc44f81a
   languageName: node
   linkType: hard
 
@@ -3515,6 +3516,13 @@ __metadata:
     get-intrinsic: "npm:^1.2.6"
     is-array-buffer: "npm:^3.0.4"
   checksum: 10/4821ebdfe7d699f910c7f09bc9fa996f09b96b80bccb4f5dd4b59deae582f6ad6e505ecef6376f8beac1eda06df2dbc89b70e82835d104d6fcabd33c1aed1ae9
+  languageName: node
+  linkType: hard
+
+"artichokie@npm:^0.4.5":
+  version: 0.4.6
+  resolution: "artichokie@npm:0.4.6"
+  checksum: 10/40b1552ae3f5da734e934d0c62918fe19d4ea1ba62ab46f20e8d8e4446bcd74c7915991e1314a14598c645aaecbf4056cf3d2885c87f06e69a245e3e58f4ae11
   languageName: node
   linkType: hard
 
@@ -7574,7 +7582,7 @@ __metadata:
     "@eslint/eslintrc": "npm:^3.3.7"
     "@eslint/js": "npm:^10.0.1"
     "@react-oauth/google": "npm:^0.13.5"
-    "@rolldown/plugin-babel": "npm:^0.2.4"
+    "@rolldown/plugin-babel": "npm:^0.3.2"
     "@stylistic/eslint-plugin": "npm:^6.1.0"
     "@stylistic/eslint-plugin-ts": "npm:^4.4.1"
     "@testing-library/dom": "npm:^10.4.2"
